@@ -1,13 +1,13 @@
 # Declaring variables
 
 ## Declaring numbers
-Luva is similar to Lua in how variables are declared. Here's an example below.
+Luva is similar to Lua in how variables are declared.
 `x = 10`
 
 You can also use the _'local'_ keyword like you would in lua as well.
 `local y = 20`
 
-Numbers can be whole, or use decimals, like such below.
+Numbers can be whole, or use decimals.
 `local z = 30.49387`
 
 There's also support for hex numbers, of course.
