@@ -21,7 +21,7 @@ t = @:<expression>:[number][number][...]
 In Luva, preallocation is used to make space in the array-part of a table.
 It can be very handy at times, but it's mostly used for speed gains.
 
-```lua
+```javascript
 // This will preallocate the array part of the table 'a' from 1 to 100:
 local a = @[100]
 
