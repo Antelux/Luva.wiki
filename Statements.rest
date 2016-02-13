@@ -1,9 +1,12 @@
 If-else-statements
 ==================
+
+```javascript
 if <condition> { <statement> }
 if <condition> { <statement> } else { <statement> }
 if <condition> { <statement> } elseif <condition> { <statement> }
-if <condition> { <statement> } elseif <condition> { <statement> } else { <statement> }::
+if <condition> { <statement> } elseif <condition> { <statement> } else { <statement> }
+```
 
 Unless statements
 =================
