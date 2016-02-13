@@ -1,3 +1,15 @@
+Here, you can find statements, along with how they should be created syntactically.
+Do know that <condtion> is anything can be evaluated as a boolean, such as:
+```lua
+local x, y = 10, 20
+x < y // true
+x > y // false
+x == y // false
+```
+And etc.
+Lastly, <statement> is just any valid Luva code.
+
+
 If-else-statements
 ==================
 
@@ -8,6 +20,9 @@ if <condition> { <statement> } elseif <condition> { <statement> }
 if <condition> { <statement> } elseif <condition> { <statement> } else { <statement> }
 ```
 
+If statements are one of the most basic statements of Luva. 
+You can use it just like you would Lua, but do note that your 'thens' should become '{' and your 'ends' should become '}.'
+
 Unless statements
 =================
 
@@ -15,17 +30,25 @@ Unless statements
 unless <condition> { <statement> }
 ```
 
+An unless statement is essentially an inverse version of 'if.'
+Putting it into words can be done like so:
+"Unless this condition is true, then run this code."
+It can be a bit confusing at first, but review the examples below if you need a better understanding.
+
+```javascript
+local x = 10
+
+unless x == 100 {
+    print("x isn't 100 yet!"
+}
+```
+
 Switch statements
 ==================
 
-Guard statements
-================
-```javascript
-guard <condition> else { <statement> }
-```
-
 Try and catch statements
 ========================
+(Suggested by SquidDev)
 
 ```javascript
 try { <statement> }
@@ -34,12 +57,82 @@ try { <statement> } catch <string: errorName> { <statement> }
 try { <statement> } catch <string: errorName> { <statement> } catch { <statement> }
 ```
 
+Try and catch statements are used for error checking and maintenance.
+Essentially, Luva will 'try' to run your code. If it errors, your program won't break from the error.
+Instead, you're able to catch the error, and execute code based on it.
+Here's an example below:
+
+```javascript
+// We can safely run code by using 'try' statements:
+try {
+     local x = "test" .. nil
+}
+
+// Now, running this won't work, but it won't error or anything like that either.
+// Instead, we need to catch any errors thrown back.
+
+try  {
+     local x = "test" .. nil
+} catch {
+     print("Got an error: " ..e) // 'e' is always the variable for the error.
+}
+
+// Running the above code gives the following output:
+// Got an error: attempt to concatenate a nil value
+
+// Now, what if we wanted to take it a step further, and specify what code to do on what errors?
+// Well, we can do so like such:
+
+local i = 2
+try {
+    // We'll be making our own errors to show the ability to catch multiple errors.
+     if i == 1 { error("no more available space") }
+     elseif i == 2 { error("file name taken") }
+     elseif i == 3 { error("unspecified file name") }
+     else { error("cannot open read-only files") }
+} catch "no more available space" { // Only run this code if this specific error is thrown.
+     printError("Only " ..fs.getFreeSpace("/").. " bytes left of space.")
+} catch "file name taken" {
+     printError("You must specify a different file name!")
+} catch "unspecified file name" {
+     printError("You must specify a file name!")
+} catch { // This should always be placed last. Deals with catching errors that aren't expected.
+     printError("Unexpected error: " ..e)
+}
+// And of course, this will print "You must specify a different file name!"
+```
+
 With statements
 ===============
+(Suggested by SquidDev)
 
 ```javascript
 with var1, var2, ... = x, y, ... { <statement> }
 with var1, var2, ... = x, y, ... { <statement> } catch { <statement> } // Where e is the default value of the error.
 with var1, var2, ... = x, y, ... { <statement> } catch <string: errorName> { <statement> }
 with var1, var2, ... = x, y, ... { <statement> } catch <string: errorName> { <statement> } catch { <statement> }
+```
+
+The 'with' statement is a sort of combination of assignment and a 'try' statement.
+It's used more so for convenience then it is for doing anything more special, as a 
+'with' statement  can easily be replaced by a 'try' statement.
+
+```javascript
+// As seen with the syntax above, we specify a variable or list of variables to assign.
+with file = fs.open("test", "w") {
+     file.write("testing!")
+     file.close()
+}
+
+// Of course, if this were to error, it wouldn't affect the program running.
+// Though, it would be useful to get any errors. Luckily, we can use catch here just like we would with try.
+
+with file = fs.open("rom/programs/hello", "w") {
+     file.write("Hello, world!")
+     file.close()
+} catch "cannot open read only files" {
+     printError("Please specify a non-read-only file.")
+} catch {
+     printError("Unexpected error: " ..e)
+}
 ```
