@@ -1,5 +1,5 @@
 Conditional Operators
-=====================
+---------------------
 ```lua
 local x, y = 10, 20
 if x == y { print("x equals y!") } // False
@@ -10,7 +10,7 @@ if not x { print("x is not true") } // False
 ```
 
 Relational Operators
-====================
+--------------------
 ```lua
 local x, y = 10, 20
 if x < y { print("x is smaller than y") } // True
@@ -20,7 +20,7 @@ if x >= { print("x is larger than or equal to y") } // False
 ```
 
 Increment / Decrement
-=====================
+---------------------
 
 ```lua
 local x = 10
