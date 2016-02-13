@@ -48,6 +48,13 @@ Declaring booleans is done how it's done in Lua.
 local b1, b2 = true, false
 ```
 
+Nils
+----
+Declaring nils is done how it's done in Lua.
+```lua
+local test = nil
+```
+
 Tables
 ------
 Tables in Luva are similar to Lua, but a bit different in syntax.
