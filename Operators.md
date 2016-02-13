@@ -29,7 +29,7 @@ x-- // Decrements, or subtracts 1 from x.
 ```
 
 Arithmetic Assign Operators
-===========================
+---------------------------
 
 ```lua
 local x = 10
@@ -42,7 +42,7 @@ x %= 10 // x modulo 10.
 ```
 
 Binary Operators
-================
+----------------
 ```lua
 local x, y = 10
 y = x & 10 // Bitwise 'and' of x and 10.
@@ -55,7 +55,7 @@ y = x << 10 // y becomes x shifted left by 10 bits.
 ```
 
 Binary Assignment Operators
-===========================
+---------------------------
 ```lua
 local x = 10
 x &= 10 // x equals the bitwise 'and' of x and 10.
@@ -67,7 +67,7 @@ x << 10 // x is shifted left by 10 bits.
 ```
 
 Other Assignment Operators
-==========================
+--------------------------
 ```lua
 local str = "test"
 str .= "ing" // Appends the string "ing" to the end of str.
