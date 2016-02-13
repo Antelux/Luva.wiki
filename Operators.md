@@ -1,6 +1,6 @@
 Conditional Operators
 ---------------------
-```lua
+```javascript
 local x, y = 10, 20
 if x == y { print("x equals y!") } // False
 if x ~= y { print("x isn't equal to y!") } // True
@@ -11,7 +11,7 @@ if not x { print("x is not true") } // False
 
 Relational Operators
 --------------------
-```lua
+```javascript
 local x, y = 10, 20
 if x < y { print("x is smaller than y") } // True
 if x <= y { print("x is smaller than or equal to y") } // True
@@ -22,7 +22,7 @@ if x >= { print("x is larger than or equal to y") } // False
 Increment / Decrement
 ---------------------
 
-```lua
+```javascript
 local x = 10
 x++ // Increments, or adds 1 to x.
 x-- // Decrements, or subtracts 1 from x.
@@ -31,7 +31,7 @@ x-- // Decrements, or subtracts 1 from x.
 Arithmetic Assign Operators
 ---------------------------
 
-```lua
+```javascript
 local x = 10
 x += 10 // Adds 10 to x.
 x -= 10 // Subtractions 10 from x.
@@ -43,7 +43,8 @@ x %= 10 // x modulo 10.
 
 Binary Operators
 ----------------
-```lua
+
+```javascript
 local x, y = 10
 y = x & 10 // Bitwise 'and' of x and 10.
 y = x | 10 // Bitwise 'or' of x and 10.
@@ -56,7 +57,8 @@ y = x << 10 // y becomes x shifted left by 10 bits.
 
 Binary Assignment Operators
 ---------------------------
-```lua
+
+```javascript
 local x = 10
 x &= 10 // x equals the bitwise 'and' of x and 10.
 x |= 10 // x equals the bitwise 'or' of x and 10.
@@ -68,7 +70,8 @@ x << 10 // x is shifted left by 10 bits.
 
 Other Assignment Operators
 --------------------------
-```lua
+
+```javascript
 local str = "test"
 str .= "ing" // Appends the string "ing" to the end of str.
 ```
