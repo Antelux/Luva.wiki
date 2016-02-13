@@ -45,6 +45,48 @@ unless x == 100 {
 ```
 
 
+Guard statements
+================
+
+```javascript
+guard <condition> else { <statement> }
+```
+
+'guard' statements are similar to 'unless' statements in terms of logic, but they take it one
+step further, and automatically return from the current scope if the condition is not met.
+Refer to the example below for a better idea of this.
+
+```javascript
+// Guard statements help with checking that everything is going the way it should.
+// If a guard statement evaluates a condition as false, it will automatically return from the current scope it's in.
+
+local args = [...]
+local fileName = args[1]
+local fileAmount = tonumber(args[2])
+print("Checking file...")
+
+guard fileName else {
+      // If there isn't a given file name, then it returns from it's scope. Since that scope happens
+      // to be on the first level, it will return from the program all together.
+      printError("must input a file name!")
+}
+
+guard fs.exists(fileName) else {
+      // Will return if the file doesn't exist.
+      printError(fileName.. " doesn't exist!")
+}
+
+guard fileAmount else {
+      printError("expected <fileAmount> to be a number!")
+}
+
+print("Reading the file " ..fileName.. "...")
+local file = fs.open(fileName, "r")
+guard file else {
+      printError("unexpected error: unable to open file.")
+}
+```
+
 Try and catch statements
 ========================
 (Suggested by SquidDev)
