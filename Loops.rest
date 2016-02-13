@@ -1,0 +1,68 @@
+while/until: Condition -> Code cycle.
+repeat while/until: Code -> Condition cycle.
+
+
+Repeat loop
+-----------
+```lua
+repeat { <statement> }
+```
+
+A repeat loop is a loop that will run indefinitely until the loop is broken from.
+
+Until loop
+----------
+```lua
+until <condition> { <statement> }
+repeat until <condition> { <statement> }
+```
+
+An until loop is ran until a certain condition is met.
+Refer to the following example:
+```lua
+local x = 10
+until x == 100 {
+     print("X isn't 100 yet!")
+     x += 10
+}
+```
+
+While loop
+----------
+```lua
+while <condition> { <statement> }
+repeat while <condition> { <statement> }
+```
+
+A while loop is ran while a certain condition is met.
+Refer to the following example:
+```lua
+local x = 10
+while x < 100 {
+     print("x is still smaller than 100!")
+     x += 10
+}
+```
+
+For loop
+--------
+```lua
+for i = number, number { <statement> }
+for i = number, number, number { <statement> }
+```
+
+A for loop is a loop that's ran a certain number of times.
+Refer to the example below.
+
+```lua
+// This loop is ran 10 times, with i being assigned a value between 1 - 10 every iteration.
+for i = 1, 10 {
+     print("Hi! Currently at " ..i)
+}
+
+// This loop will run only five times, as by supplying it with a third number,
+// We can control what value i is increased or decreased by every iteration.
+for i = 0, 10, 2 {
+     print("Hi! Currently at " ..i)
+}
+```
