@@ -33,6 +33,7 @@ Strings
 We can declare strings using quotation marks (" or ').
 ```lua
 local str = "I'm a string!"
+local str2 = 'This is also a string!'
 ```
 
 Concatenation is also the same as it's done in Lua.
