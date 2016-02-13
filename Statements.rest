@@ -23,6 +23,7 @@ if <condition> { <statement> } elseif <condition> { <statement> } else { <statem
 If statements are one of the most basic statements of Luva. 
 You can use it just like you would Lua, but do note that your 'thens' should become '{' and your 'ends' should become '}.'
 
+
 Unless statements
 =================
 
@@ -33,18 +34,16 @@ unless <condition> { <statement> }
 An unless statement is essentially an inverse version of 'if.'
 Putting it into words can be done like so:
 "Unless this condition is true, then run this code."
-It can be a bit confusing at first, but review the examples below if you need a better understanding.
+It can be a bit confusing at first, but review the example below if you need a better understanding.
 
 ```javascript
 local x = 10
 
 unless x == 100 {
-    print("x isn't 100 yet!"
+    print("x isn't 100 yet!")
 }
 ```
 
-Switch statements
-==================
 
 Try and catch statements
 ========================
@@ -101,6 +100,7 @@ try {
 }
 // And of course, this will print "You must specify a different file name!"
 ```
+
 
 With statements
 ===============
