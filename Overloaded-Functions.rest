@@ -1,0 +1,49 @@
+Syntax:
+```javascript
+overloaded function foo:
+    (x) { <statement> }
+
+overloaded function foo:
+    (x, y) { <statement> }
+
+overloaded function foo:
+    (x)    { <statement> },
+    (x, y) { <statement> }
+
+overloaded function foo:
+    (x)    { <statement> },
+    (...)  { <statement> }
+```
+
+Overloaded functions are functions that can run execute different pieces of code based on the amount of
+arguments that are given to them. They're a sort of way to put together many functions into one, universal
+function for ease of programming. Look at the example below to see it in action.
+
+```javascript
+// Our standard overloaded function.
+// We've set it up to handle 1 - 3 arguments.
+local overloaded function operation:
+     (x)       { print("1: ", x)       },
+     (x, y)    { print("2: ", x, y)    },
+     (x, y, z) { print("3: ", x, y, z) }
+
+operation(10)
+operation(10, 20)
+operation(10, 20, 30)
+// This will error, saying the function cannot support 4 arguments,
+// as we haven't given it the code to do so.
+operation(10, 20, 30, 40)
+
+// However, we can deal with an unexpected amount of arguments in an overloaded function:
+local overloaded function test:
+     (a)    { print("Only one argument: " ..a) },
+     (a, b) { print("Two arguments: " ..a.. " and " ..b) },
+     (...)  {
+          // Whenever test gets an amount of arguments that are more than what was planned for
+          // this function is called instead.
+          print("Unexpected amount of arguments: ", ...)
+     }
+
+test("hello") // Prints "Only one argument: hello"
+test(1, 2, 3) // Prints "Unexpected amount of arguments: 123"
+```
