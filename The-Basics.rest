@@ -19,7 +19,7 @@ local z = 30.49387
 ```
 
 There's also support for hex numbers, of course.
-```javascript
+```lua
 a = 0xFF // 255`
 ```
 
@@ -51,28 +51,28 @@ local b1, b2 = true, false
 Tables
 ------
 Tables in Luva are similar to Lua, but a bit different in syntax.
-```javascript
+```lua
 local table = [] // This creates a new, empty table.
 ```
 
 We can put values in a table that are indexed by numerical order.
-```javascript
+```lua
 local table2 = [10, 20, 30, 40, 50] // The index starts at 1, so table2[4] is 40.
 ```
 
 We can also use specific numbers to index the table by.
-```javascript
+```lua
 local table3 = [42: "Testing", 38: 125, 4389: true]
 print(table3[42]) // Prints out "Testing"
 ```
 
 Here's how we can index a table by strings:
-```javascript
+```lua
 local table4 = [Hello: 123, World: 456, "2": "This is a string index, not a numerical one. The quotes are optional."]
 print(table4.Hello); print(table4["World"]) // Those are the two different ways of accessing a string index.
 ```
 
 Whenever we need to index a table by something else, such as another table, boolean, or expression, we enclose it with colons.
-```javascript
+```lua
 local table5 = [:true: 1, :false: 2, :[1, 2, 3]: 456, :10 + 20 / 30: 40, :354 >> 2: 7]`
 ```
