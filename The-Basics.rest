@@ -1,6 +1,8 @@
-# Declaring variables
+Declaring variables
+===================
 
-## Declaring numbers
+Numbers
+-------
 Luva is similar to Lua in how variables are declared.
 ```lua
 x = 10
@@ -26,7 +28,8 @@ And binary numbers, as well, which use a similar notation to hex numbers.
 b = 0b1111 // This is 15. The numbers that come after can only be 1's and 0's.
 ```
 
-## Declaring strings
+Strings
+-------
 We can declare strings using quotation marks (" or ').
 ```lua
 local str = "I'm a string!"
@@ -37,13 +40,15 @@ Concatenation is also the same as it's done in Lua.
 local message = "test"..."ing"
 ```
 
-## Declaring booleans
+Booleans
+--------
 Declaring booleans is done how it's done in Lua.
 ```lua
 local b1, b2 = true, false
 ```
 
-## Declaring tables.
+Tables
+------
 Tables in Luva are similar to Lua, but a bit different in syntax.
 ```javascript
 local table = [] // This creates a new, empty table.
