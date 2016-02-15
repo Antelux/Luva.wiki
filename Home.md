@@ -6,12 +6,13 @@ Be aware that this wiki assumes you've had at least some basic experience with L
 
 
 Read me before you continue!
-----------------------------
+============================
 
 I define the syntax for certain things, so you should know what I mean by referring to the below.
 
-*<expression>* is just anything in Luva that can be evaluated.
-For example:
+<expression>
+------------
+An expression is anything in Luva that can be evaluated. For example:
 
 ```javascript
 x + y - z
