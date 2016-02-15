@@ -18,7 +18,7 @@ local function add(a: number, b: number) {
 
 Now, if the user attempts to call this function and doesn't pass a number for a or b, the function will automatically error, stating that the user has failed to give it the appropriate arguments.
 
-Any type that's returned from the function ***type()*** is usable for specification.
+Any type that's returned from the function **type()** is usable for specification.
 
 Here's another example of using type specification.
 ```javascript
