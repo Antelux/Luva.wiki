@@ -10,7 +10,7 @@ Read me before you continue!
 
 I define the syntax for certain things, so you should know what I mean by referring to the below.
 
-<expression>
+/<expression/>
 ------------
 An expression is anything in Luva that can be evaluated. For example:
 
