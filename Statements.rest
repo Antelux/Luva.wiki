@@ -1,15 +1,3 @@
-Here, you can find statements, along with how they should be created syntactically.
-Do know that <condtion> is anything can be evaluated as a boolean, such as:
-```lua
-local x, y = 10, 20
-x < y // true
-x > y // false
-x == y // false
-```
-And etc.
-Lastly, <statement> is just any valid Luva code.
-
-
 If-else-statements
 ==================
 
