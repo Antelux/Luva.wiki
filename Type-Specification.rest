@@ -1,0 +1,48 @@
+In Luva, Type Specification is essentially telling a function which variables should be of what type.
+For example, look at the function below:
+
+```javascript
+local function add(a, b) {
+     return a + b
+}
+```
+
+This function looks fine, but what if we wanted to ensure that a and b are both numbers in order to prevent errors from occurring?
+Well, this is where type specification comes in. By using a colon (:), we can specify what type the variable should be.
+
+```javascript
+local function add(a: number, b: number) {
+     return a + b
+}
+```
+
+Now, if the user attempts to call this function and doesn't pass a number for a or b, the function will automatically error, stating that the user has failed to give it the appropriate arguments.
+
+Any type that's returned from the function ***type()*** is usable for specification.
+
+Here's another example of using type specification.
+```javascript
+local function and_gate(a: boolean, b: boolean) {
+     return a and b
+}
+
+local function rep(base: string, amount: number) {
+     local str = {}
+     for i = 1, amount {
+          str[i] = base
+     }
+     return table.concat(str)
+}
+
+local function newPlayer(name: string, color: number, inventory: table, isInvincible: boolean) {
+     if color < 1 or color > 32768 {
+          error("Color not supported!")
+     }
+     return [
+          name = name,
+          color = color,
+          inventory = inventory,
+          health = isInvincible and -1 or 100
+     ]
+}
+```
