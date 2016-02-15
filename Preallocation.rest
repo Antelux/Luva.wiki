@@ -1,14 +1,3 @@
-Do know that <expression> is just anything in Luva that can be evaluated.
-For example:
-
-```javascript
-x + y - z
-(478 * 40) >> 3
-"test".."ing"
-```
-
-And so on.
-
 Syntax:
 -------
 ```javascript
