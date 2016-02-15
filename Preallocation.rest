@@ -1,5 +1,5 @@
-Syntax:
--------
+Syntax
+------
 ```javascript
 t = @[number]
 t = @[number][number][...]
