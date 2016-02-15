@@ -1,0 +1,31 @@
+In Luva, Default values are what you use to specify a sort of "fallback" value in the case that an argument isn't given.
+As of now, they only work for classes. However, I plan to expand them to functions.
+
+For example, look at the code below.
+```javascript
+local class Entity(name, species, sound) {
+     public name, species, sound = name, species, sound
+     private shared totalEntities = 0
+     
+     public static:
+          function sayName() {
+               print("My name is " ..self.name)
+          }
+
+          function makeSound() {
+               print(self.sound)
+          }
+
+          function getTotal() {
+               print("There are " ..totalEntities.. " entities.")
+          }
+
+     private function init() {
+          totalEntities++
+     }
+}
+```
+
+In this example, we define a generic Entity class.
+Though, if we run the above class without giving it any arguments, it will error with certain functions, such as **sayName()**. To combat this, we can define default values in place of missing arguments.
+
