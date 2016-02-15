@@ -1,4 +1,5 @@
-Syntax:
+Syntax
+------
 ```javascript
 overloaded function foo:
     (x) { <statement> }
