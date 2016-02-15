@@ -21,3 +21,20 @@ x + y - z
 ```
 
 And so on.
+
+
+\<condition\>
+-------------
+A condition is anything that can be evaluated as a boolean, such as:
+```lua
+local x, y = 10, 20
+x < y // true
+x > y // false
+x == y // false
+```
+And etc.
+
+\<statement\>
+-------------
+
+A statement is used as a more general term, describing any valid Luva code, which could even be an entire program, for example.
