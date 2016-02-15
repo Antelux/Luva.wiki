@@ -29,3 +29,20 @@ local class Entity(name, species, sound) {
 In this example, we define a generic Entity class.
 Though, if we run the above class without giving it any arguments, it will error with certain functions, such as **sayName()**. To combat this, we can define default values in place of missing arguments.
 
+```javascript
+local class Entity(name => "Unknown", species => "Unknown", sound => "...") {
+     ...
+}
+```
+
+Now, if we were to run the class again without any arguments, name and species would become "Unknown" if not given, and sound would become "..."
+
+Seems easy enough, but you're able to take it one step further by using type specification as well.
+```javascript
+local class Entity(name: string => "Unknown", species: string => "Unknown", sound: string => "...") {
+     ...
+}
+```
+
+Now, in this example, name, species, and sound will all be assigned the default value associated with them if not given. However, by using type specification, we now are saying that if they are given, they must be a string.
+This way, we can be both safe with types and have variables to use at all, since they are all optionally given.
