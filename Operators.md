@@ -27,6 +27,18 @@ local x = 10
 x++ // Increments, or adds 1 to x.
 x-- // Decrements, or subtracts 1 from x.
 ```
+Arithmetic Operators
+--------------------
+
+```javascript
+local x, y = 10
+y = x + 10 // y equals x plus 10
+y = x - 10 // y equals x subtracted by 10
+y = x * 10 // y equals x times 10
+y = x / 10 // y equals x divided by 10
+y = x ^ 10 // y equals x to the power of 10
+y = x % 10 // y equals x modulo 10
+```
 
 Arithmetic Assign Operators
 ---------------------------
