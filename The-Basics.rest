@@ -8,7 +8,7 @@ Luva is similar to Lua in how variables are declared.
 x = 10
 ```
 
-You can also use the _'local'_ keyword like you would in lua as well.
+You can also use the 'local' keyword like you would in lua as well.
 ```lua
 local y = 20
 ```
@@ -38,7 +38,7 @@ local str2 = 'This is also a string!'
 
 Concatenation is also the same as it's done in Lua.
 ```lua
-local message = "test"..."ing"
+local message = "test".."ing"
 ```
 
 Booleans
